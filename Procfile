@@ -1,0 +1,1 @@
+worker: python3 ticket_bot.py
